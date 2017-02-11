@@ -1,3 +1,4 @@
+----
 server {
 	server_name ec2-54-154-211-144.eu-west-1.compute.amazonaws.com;
 	location / {
@@ -19,3 +20,4 @@ server {
 	ssl_certificate /etc/nginx/ssl/nginx.crt;
         ssl_certificate_key /etc/nginx/ssl/nginx.key;
 }
+----
